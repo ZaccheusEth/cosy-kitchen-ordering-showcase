@@ -1,23 +1,25 @@
-# How it was built
+# How It Was Built
 
-## My role
+## My Role
 
-I co-own and run the restaurant, so I know what the system has to do. I identify the problems, define the requirements and decide how the system should behave. I then test it against how the shop really works.
+I co-own and operate the business, so I understand the operational requirements behind the system.
 
-An AI coding assistant (mainly Claude Code) writes the code to my specification. I direct the work and check the result through the customer, staff and owner screens.
+I identify the problems, define what the system needs to do and translate the shop's workflows into clear requirements. I make the functional decisions and test the implementation against actual business operations.
 
-## What I bring
+An AI coding assistant, mainly Claude Code, writes the code based on my specifications. I direct the development process and validate the resulting system through its customer, staff and management workflows.
 
-- **Business operations.** I have first-hand experience of order taking, payments, kitchen coordination and daily reporting, so I can see where manual work builds up and where software helps.
-- **Requirements from real workflows.** I decide what "correct" means for the shop. A customer is never charged for a dish that has sold out, and a refund always follows the same sequence.
-- **Checks against reality.** I use the screens as customers and staff do. The system also compares wallet top-ups with the bank statement when the file is loaded.
+## What I Bring
 
-## How changes stay safe
+- **Understanding business operations.** I have first-hand experience with the challenges of running a restaurant, from order taking and payment collection to kitchen coordination and daily reporting. I can identify where manual processes create unnecessary work and where technology can improve the workflow.
+- **Translating business needs into system requirements.** I define how the system should behave based on actual operating requirements. For example, sold-out items must be blocked from checkout, and refunds must follow a consistent sequence.
+- **Validating solutions against real workflows.** I test the system through the same interfaces used by customers and staff. I also verify that financial processes behave as expected, including reconciling PayNow collections and wallet top-ups against bank statements through weekly automated verification.
 
-- Changes are tried on a **private copy with made-up data** before they reach the live shop.
-- Every night an automated check runs the whole system on an isolated copy and reports problems.
-- A deploy script checks what is already live before it ships anything.
+## How Changes Stay Safe
 
-## How I handle numbers
+- Changes are tested on a **private copy with made-up data** before being introduced to the live shop.
+- An automated check runs the entire system every night on an isolated copy and reports any problems.
+- A deployment script checks the existing live version before deploying changes.
 
-Every figure I quote has a stated source, and I label it as measured, calculated or estimated.
+## How I Handle Numbers
+
+Every figure I quote has a source. I identify whether it is measured, calculated or estimated.
