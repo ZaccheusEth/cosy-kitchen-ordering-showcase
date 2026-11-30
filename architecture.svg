@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t d" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">How the system fits together</title>
+  <desc id="d">Customers use a Telegram mini-app that talks to a Python API and database. The API updates the kitchen display and staff till live, sends Telegram messages, and checks wallet top-ups against a bank statement file.</desc>
+  <rect width="960" height="440" fill="#fffaf0"/>
+
+  <g fill="#fff3dd" stroke="#8b5a2b" stroke-width="2">
+    <rect x="30" y="170" width="210" height="100" rx="14"/>
+    <rect x="375" y="160" width="210" height="120" rx="14" fill="#ffe7bf"/>
+    <rect x="720" y="40" width="210" height="100" rx="14"/>
+    <rect x="720" y="300" width="210" height="100" rx="14"/>
+    <rect x="375" y="340" width="210" height="80" rx="14"/>
+  </g>
+
+  <g fill="#3b2a1a" text-anchor="middle">
+    <text x="135" y="212" font-size="18" font-weight="700">Customer phone</text>
+    <text x="135" y="237" font-size="14">Telegram mini-app</text>
+    <text x="135" y="258" font-size="14">React and TypeScript</text>
+
+    <text x="480" y="206" font-size="18" font-weight="700">Ordering API</text>
+    <text x="480" y="231" font-size="14">Python (FastAPI)</text>
+    <text x="480" y="252" font-size="14">with a database</text>
+
+    <text x="825" y="82" font-size="18" font-weight="700">Kitchen display</text>
+    <text x="825" y="107" font-size="14">and staff till,</text>
+    <text x="825" y="128" font-size="14">updated live (WebSocket)</text>
+
+    <text x="825" y="342" font-size="18" font-weight="700">Telegram messages</text>
+    <text x="825" y="367" font-size="14">order updates and</text>
+    <text x="825" y="388" font-size="14">the daily report</text>
+
+    <text x="480" y="372" font-size="18" font-weight="700">Bank statement file</text>
+    <text x="480" y="397" font-size="14">checks wallet top-ups</text>
+  </g>
+
+  <g stroke="#6b4a2f" stroke-width="2.5" fill="none">
+    <path d="M240 220 H364"/>
+    <path d="M585 190 H652 V90 H709"/>
+    <path d="M585 250 H652 V350 H709"/>
+    <path d="M480 338 V291"/>
+  </g>
+  <g fill="#6b4a2f">
+    <polygon points="373,220 361,214 361,226"/>
+    <polygon points="718,90 706,84 706,96"/>
+    <polygon points="718,350 706,344 706,356"/>
+    <polygon points="480,282 474,294 486,294"/>
+  </g>
+
+  <g fill="#6b4a2f" font-size="13">
+    <text x="306" y="208" text-anchor="middle">orders, payments</text>
+    <text x="494" y="312">unmatched top-ups</text>
+    <text x="494" y="330">alert the owner</text>
+  </g>
+</svg>

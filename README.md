@@ -200,13 +200,14 @@ The sales table below it has three channels. **NSC** is this outlet's own counte
 
 ---
 
-## Rules the system enforces
+## Business rules the system applies
 
-- **Exact-amount payment codes**, one per order.
-- **Sold out means sold out.** The dish is greyed in the menu, blocked at the cart and refused at checkout.
+- **Exact-amount payment codes.** Each order gets its own PayNow QR code.
+- **Real-time availability.** A sold-out dish is greyed in the menu, blocked at the cart and refused at checkout.
 - **Swaps and automatic refunds.** If a dish runs out after ordering, the customer picks a replacement or is refunded.
-- **Refunds follow one fixed sequence**, so the books stay clean.
+- **One refund sequence.** Refunds always follow the same order, so the books stay clean.
 - **A tally that never touches sales.** Sales stay exactly as rung up, and any difference is stored on its own.
+- **Bank check on wallet top-ups.** Top-ups are compared with the bank statement file, and unmatched ones are flagged for the owner.
 
 The reasoning behind these is in [design choices](design-choices.md).
 
@@ -214,17 +215,23 @@ The reasoning behind these is in [design choices](design-choices.md).
 
 ## Under the hood
 
-- **Customer app:** a Telegram mini-app (React and TypeScript), so there is nothing to install.
-- **Back end:** a Python API (FastAPI) with a database. The kitchen screen updates live over a WebSocket.
-- **Hosting:** a rented cloud server. A deploy script checks what is live before it ships anything.
-- **Payments:** PayNow QR codes for the exact order amount. The end-of-day tally checks PayNow takings against the bank, and the bank check covers wallet top-ups.
-- **Testing:** I use the screens the way staff and customers do, and an automated check runs every night on my own machine.
-- **Built with:** an AI coding assistant writes the code to my specification. See [how it was built](how-it-was-built.md).
+![How the system fits together](architecture.svg)
+
+- **Customer app:** a Telegram mini-app (React and TypeScript), so customers install nothing.
+- **Back end:** a Python API (FastAPI) with a database. The kitchen display and till update live over a WebSocket.
+- **Hosting and deployment:** a rented cloud server. A deploy script checks what is live before it ships a change.
+- **Payments:** PayNow QR codes for the exact order amount. The end-of-day tally checks takings against the bank, and the bank check covers wallet top-ups.
+- **Testing:** I use the screens the way customers and staff do, and an automated check runs every night on my own machine.
+- **Built with:** an AI coding assistant writes the code to my specification. I set the requirements and check the behaviour. See [how it was built](how-it-was-built.md).
 
 ---
 
 ## Why the Forward Deployed Engineer track
 
-I am applying to the Forward Deployed Engineer track at AIAP. Running a restaurant has taught me operations, payments, staff and reporting first-hand, which is the ground a deployed engineer has to understand on a client's site. AIAP would add the engineering depth.
+I am applying to the Forward Deployed Engineer track at AI Singapore's AIAP.
+
+Running a restaurant has taught me how ordering, payments, kitchen work, staff and reporting fit together in practice. That lets me find the real business problem before choosing a technical fix, which is the ground a deployed engineer has to cover on a client's site.
+
+This project joins the two. I turned the shop's needs into requirements, directed AI-assisted development and tested the result in a live business. AIAP would add the engineering depth to do the same for other businesses.
 
 *All screens come from a private test copy with made-up demo data. No real customer, order or staff data appears.*
