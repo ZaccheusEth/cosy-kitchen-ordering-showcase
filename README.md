@@ -23,7 +23,7 @@
 
 ## 1. Customers order and pay from their phones
 
-<table>
+<table width="100%">
 <tr>
 <td width="33%" valign="top"><img src="screens/01-customer-menu.png" width="100%" alt="Menu"></td>
 <td width="33%" valign="top"><img src="screens/04-customer-paynow.png" width="100%" alt="Pay with PayNow"></td>
@@ -40,7 +40,7 @@
 
 ### Stamp card
 
-<table>
+<table width="100%">
 <tr>
 <td width="34%"><img src="screens/06-customer-stamp-card.png" alt="Stamp card showing 3 visits"></td>
 <td width="66%" valign="top">
@@ -57,7 +57,7 @@
 
 ### Prepaid wallet (NSC)
 
-<table>
+<table width="100%">
 <tr>
 <td width="25%" valign="top"><img src="screens/16-home-wallet-bonus.png" width="100%" alt="Home with the bonus card"></td>
 <td width="25%" valign="top"><img src="screens/14-wallet-topup.png" width="100%" alt="Top-up page"></td>
@@ -149,7 +149,7 @@ Notifications are designed to focus on information that requires customer attent
 
 Once a customer taps **I've Paid**, the order appears under **To Cook** on the kitchen display screen.
 
-<table>
+<table width="100%">
 <tr>
 <td width="33%" valign="top"><img src="screens/07a-kds-new-order.png" width="100%" alt="New order arrives"></td>
 <td width="33%" valign="top"><img src="screens/07b-kds-preparing.png" width="100%" alt="Preparing"></td>
@@ -178,7 +178,7 @@ The figures below are sample numbers from a made-up day. The report layout is th
 
 ### Step 1 · Reconcile the bank tally
 
-<table>
+<table width="100%">
 <tr>
 <td width="55%" valign="top"><img src="screens/09-staff-reports-cash-tally.png" width="100%" alt="End-of-day tally"></td>
 <td width="45%" valign="top">
@@ -199,7 +199,7 @@ The sales breakdown covers three channels:
 
 ### Step 2 · Staff submit the daily report
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top"><img src="screens/12a-daily-report-submit.png" width="100%" alt="Daily report card, ready to submit"></td>
 <td width="50%" valign="top"><img src="screens/12b-daily-report-submitted.png" width="100%" alt="Daily report submitted"></td>
@@ -220,7 +220,7 @@ The sales breakdown covers three channels:
 
 ### Step 3 · The report is automatically delivered
 
-<table>
+<table width="100%">
 <tr>
 <td width="50%" valign="top"><img src="reports-actual/1c-automated-outlet-post.png" width="100%" alt="Daily report"></td>
 <td width="50%" valign="top">
