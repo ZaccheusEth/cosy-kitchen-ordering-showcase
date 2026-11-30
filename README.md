@@ -4,8 +4,6 @@
 
 **By Zaccheus Lee.** I co-own Cosy Kitchen in Singapore, and this system runs there every day. I designed it around how the shop takes orders, collects payment and reports. This page shows what it does for the customer, the kitchen and the owner.
 
-> *For the AIAP panel: this is the pitch I would give another restaurant owner. I decided what the system does, tested it and put it into daily use. An AI coding assistant wrote the code. [How it was built](how-it-was-built.md) covers my role.*
-
 ![One order from phone to ready: a 45-second walkthrough on demo data](screens/11-demo-order-to-ready.gif)
 
 *A customer orders and pays, the order lands on the kitchen screen, staff cook it and mark it ready, and the customer's phone says so. Demo data.*
@@ -221,6 +219,7 @@ The reasoning behind these is in [design choices](design-choices.md).
 - **Hosting:** a rented cloud server. A deploy script checks what is live before it ships anything.
 - **Payments:** PayNow QR codes for the exact order amount. The end-of-day tally checks PayNow takings against the bank, and the bank check covers wallet top-ups.
 - **Testing:** I use the screens the way staff and customers do, and an automated check runs every night on my own machine.
+- **Built with:** an AI coding assistant writes the code to my specification. See [how it was built](how-it-was-built.md).
 
 ---
 
