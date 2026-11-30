@@ -25,7 +25,7 @@
 
 | | | |
 |---|---|---|
-| ![Menu](screens/01-customer-menu.png) | ![Pay with PayNow](screens/04-customer-paynow.png) | ![Order ready](screens/05-customer-order-ready.png) |
+| <img src="screens/01-customer-menu.png" width="240" alt="Menu"> | <img src="screens/04-customer-paynow.png" width="240" alt="Pay with PayNow"> | <img src="screens/05-customer-order-ready.png" width="240" alt="Order ready"> |
 | **Browse and order.** Customers order through Telegram without installing another app. The menu reflects current availability, and dishes can be customised. | **Pay with PayNow.** Each order generates a unique QR code for the exact amount. Customers tap I've Paid to submit their payment confirmation and send the order to the kitchen. Actual payment receipts are subsequently verified against the bank statement. | **Track the order.** Customers can follow their order from confirmation to preparation and collection readiness. |
 
 ## 2. Loyalty and prepaid payments
@@ -51,7 +51,7 @@
 
 | | | | |
 |---|---|---|---|
-| ![Home with the bonus card](screens/16-home-wallet-bonus.png) | ![Top-up page](screens/14-wallet-topup.png) | ![Paying from the wallet](screens/15-wallet-checkout.png) | ![Wallet balance and history](screens/13-customer-wallet.png) |
+| <img src="screens/16-home-wallet-bonus.png" width="170" alt="Home with the bonus card"> | <img src="screens/14-wallet-topup.png" width="170" alt="Top-up page"> | <img src="screens/15-wallet-checkout.png" width="170" alt="Paying from the wallet"> | <img src="screens/13-customer-wallet.png" width="170" alt="Wallet balance and history"> |
 | **Promote top-ups.** The home page displays the available top-up bonus. | **Add credit.** Customers can top up $20, $50 or $100, once a day, with the bonus displayed upfront. | **Pay instantly.** Customers select the wallet at checkout without going through PayNow. | **Track transactions.** Customers can view their wallet balance, payments and refunds. |
 
 - Until 31/12/26, every top-up earns 10% bonus credit. It can be used for orders but is not refundable.
@@ -133,7 +133,7 @@ Once a customer taps **I've Paid**, the order appears under **To Cook** on the k
 
 | | | |
 |---|---|---|
-| ![New order arrives](screens/07a-kds-new-order.png) | ![Preparing](screens/07b-kds-preparing.png) | ![Done](screens/07c-kds-ready-done.png) |
+| <img src="screens/07a-kds-new-order.png" width="300" alt="New order arrives"> | <img src="screens/07b-kds-preparing.png" width="300" alt="Preparing"> | <img src="screens/07c-kds-ready-done.png" width="300" alt="Done"> |
 | **Order received.** Staff see the order, including add-ons, preparation notes and a summary of items. | **Preparation tracked.** Staff move each order through the workflow by cooking and selecting Mark Ready. A wait timer tracks how long each order has been pending. | **Order completed.** Completed orders leave the active queue, and the daily tally updates. |
 
 Walk-in customers can also place their orders at the **staff till**. These orders enter the same kitchen queue and follow the same menu and business rules ([screen](screens/08-staff-pos-till.png)).
