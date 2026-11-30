@@ -34,12 +34,12 @@
 
 <table>
 <tr>
-<td width="34%"><img src="screens/06-customer-stamp-card.png" alt="Stamp card showing 4 visits"></td>
+<td width="34%"><img src="screens/06-customer-stamp-card.png" alt="Stamp card showing 3 visits"></td>
 <td width="66%" valign="top">
 
 **Every qualifying order is a visit and earns a stamp.**
 
-- Free rewards at 5, 10 and 15 visits: a homemade drink, a dessert and a finger food.
+- Free rewards at 3, 5, 8 and 10 stamps: a homemade drink, a dessert, a side or finger food, and a main. The card then starts again.
 - Customers claim a reward by adding the item to the cart, in any order.
 - Each outlet can turn the card on or off and reset it monthly or quarterly.
 
@@ -117,7 +117,7 @@ Use it on your next order.
 
 **A stamp reward unlocked**, with a button to open the card (“🎯 View your stamp card”):
 ```
-🎯 Stamp collected — you now have 5 stamps!
+🎯 Stamp collected — you now have 3 stamps!
 
 🎁 You've unlocked Any Homemade Drink — it's free on your next order. Just add it to your cart to redeem.
 ```
