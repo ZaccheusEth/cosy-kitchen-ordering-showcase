@@ -4,7 +4,7 @@
 
 **I developed this system around the business's actual operations by defining the requirements, making operational decisions and testing the system against real workflows.** This showcase covers how it supports customers, staff and business management.
 
-![One order from phone to ready: a 45-second walkthrough on demo data](screens/11-demo-order-to-ready.gif)
+![One order from phone to ready: a 45-second walkthrough on demo data](screens/11-demo-order-to-ready-r2.gif)
 
 *A complete order journey: a customer places and pays for an order, the kitchen receives it, staff prepare and mark it ready, and the customer receives a notification. Demo data.*
 
@@ -25,9 +25,9 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><img src="screens/01-customer-menu.png" width="100%" alt="Menu"></td>
-<td width="33%" valign="top"><img src="screens/04-customer-paynow.png" width="100%" alt="Pay with PayNow"></td>
-<td width="33%" valign="top"><img src="screens/05-customer-order-ready.png" width="100%" alt="Order ready"></td>
+<td width="33%" valign="top"><img src="screens/01-customer-menu-r2.png" width="100%" alt="Menu"></td>
+<td width="33%" valign="top"><img src="screens/04-customer-paynow-r2.png" width="100%" alt="Pay with PayNow"></td>
+<td width="33%" valign="top"><img src="screens/05-customer-order-ready-r2.png" width="100%" alt="Order ready"></td>
 </tr>
 <tr>
 <td valign="top"><b>Browse and order.</b> Customers order through Telegram without installing another app. The menu reflects current availability, and dishes can be customised.</td>
@@ -42,7 +42,7 @@
 
 <table width="100%">
 <tr>
-<td width="34%"><img src="screens/06-customer-stamp-card.png" alt="Stamp card showing 3 visits"></td>
+<td width="34%"><img src="screens/06-customer-stamp-card-r2.png" alt="Stamp card showing 3 visits"></td>
 <td width="66%" valign="top">
 
 **Reward repeat customers automatically.**
@@ -59,16 +59,16 @@
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><img src="screens/16-home-wallet-bonus.png" width="100%" alt="Home with the bonus card"></td>
-<td width="50%" valign="top"><img src="screens/14-wallet-topup.png" width="100%" alt="Top-up page"></td>
+<td width="50%" valign="top"><img src="screens/16-home-wallet-bonus-r2.png" width="100%" alt="Home with the bonus card"></td>
+<td width="50%" valign="top"><img src="screens/14-wallet-topup-r2.png" width="100%" alt="Top-up page"></td>
 </tr>
 <tr>
 <td valign="top"><b>Promote top-ups.</b> The home page displays the available top-up bonus.</td>
 <td valign="top"><b>Add credit.</b> Customers can top up $20, $50 or $100, once a day, with the bonus displayed upfront.</td>
 </tr>
 <tr>
-<td width="50%" valign="top"><img src="screens/15-wallet-checkout.png" width="100%" alt="Paying from the wallet"></td>
-<td width="50%" valign="top"><img src="screens/13-customer-wallet.png" width="100%" alt="Wallet balance and history"></td>
+<td width="50%" valign="top"><img src="screens/15-wallet-checkout-r2.png" width="100%" alt="Paying from the wallet"></td>
+<td width="50%" valign="top"><img src="screens/13-customer-wallet-r2.png" width="100%" alt="Wallet balance and history"></td>
 </tr>
 <tr>
 <td valign="top"><b>Pay instantly.</b> Customers select the wallet at checkout without going through PayNow.</td>
@@ -157,8 +157,8 @@ Once a customer taps **I've Paid**, the order appears under **To Cook** on the k
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><img src="screens/07a-kds-new-order.png" width="100%" alt="New order arrives"></td>
-<td width="50%" valign="top"><img src="screens/07b-kds-preparing.png" width="100%" alt="Preparing"></td>
+<td width="50%" valign="top"><img src="screens/07a-kds-new-order-r2.png" width="100%" alt="New order arrives"></td>
+<td width="50%" valign="top"><img src="screens/07b-kds-preparing-r2.png" width="100%" alt="Preparing"></td>
 </tr>
 <tr>
 <td valign="top"><b>Order received.</b> Staff see the order, including add-ons, preparation notes and a summary of items.</td>
@@ -168,11 +168,11 @@ Once a customer taps **I've Paid**, the order appears under **To Cook** on the k
 
 **Order completed.** Completed orders leave the active queue, and the daily tally updates.
 
-Walk-in customers can also place their orders at the **staff till**. These orders enter the same kitchen queue and follow the same menu and business rules ([screen](screens/08-staff-pos-till.png)).
+Walk-in customers can also place their orders at the **staff till**. These orders enter the same kitchen queue and follow the same menu and business rules ([screen](screens/08-staff-pos-till-r2.png)).
 
 **Kitchen tools.** The kitchen display also includes a fryer strip and a "to make" strip to group preparation tasks. Each order has a wait timer, and the screen prompts staff to enable sound for incoming orders.
 
-![Kitchen helpers on the kitchen screen](screens/07d-kds-kitchen-helpers.png)
+![Kitchen helpers on the kitchen screen](screens/07d-kds-kitchen-helpers-r2.png)
 
 *The kitchen screen during a busy morning (demo data): 1 fryer strip, 2 to-make strip, 3 wait timers, 4 sound prompt.*
 
@@ -184,7 +184,7 @@ The figures below are sample numbers from a made-up day. The report layout is th
 
 ### Step 1 · Reconcile the bank tally
 
-<img src="screens/09-staff-reports-cash-tally.png" width="100%" alt="End-of-day tally">
+<img src="screens/09-staff-reports-cash-tally-r2.png" width="100%" alt="End-of-day tally">
 
 **Compare bank receipts against expected collections.** Staff enter the amount received by the bank. The till compares it against the expected amount from the day's transactions. Any difference is recorded separately and does not alter the sales figures.
 
@@ -200,8 +200,8 @@ The sales breakdown covers three channels:
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><img src="screens/12a-daily-report-submit.png" width="100%" alt="Daily report card, ready to submit"></td>
-<td width="50%" valign="top"><img src="screens/12b-daily-report-submitted.png" width="100%" alt="Daily report submitted"></td>
+<td width="50%" valign="top"><img src="screens/12a-daily-report-submit-r2.png" width="100%" alt="Daily report card, ready to submit"></td>
+<td width="50%" valign="top"><img src="screens/12b-daily-report-submitted-r2.png" width="100%" alt="Daily report submitted"></td>
 </tr>
 <tr>
 <td valign="top">
@@ -221,7 +221,7 @@ The sales breakdown covers three channels:
 
 <table width="100%">
 <tr>
-<td width="50%" valign="top"><img src="reports-actual/1c-automated-outlet-post.png" width="100%" alt="Daily report"></td>
+<td width="50%" valign="top"><img src="reports-actual/1c-automated-outlet-post-r2.png" width="100%" alt="Daily report"></td>
 <td width="50%" valign="top">
 
 **One consolidated report.** The system automatically posts the daily report in one message. It includes sales by channel, total sales, staff shifts, best sellers by channel with a one-line insight, and notes for the next shift.
