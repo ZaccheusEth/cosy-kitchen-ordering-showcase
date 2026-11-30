@@ -59,14 +59,18 @@
 
 <table width="100%">
 <tr>
-<td width="25%" valign="top"><img src="screens/16-home-wallet-bonus.png" width="100%" alt="Home with the bonus card"></td>
-<td width="25%" valign="top"><img src="screens/14-wallet-topup.png" width="100%" alt="Top-up page"></td>
-<td width="25%" valign="top"><img src="screens/15-wallet-checkout.png" width="100%" alt="Paying from the wallet"></td>
-<td width="25%" valign="top"><img src="screens/13-customer-wallet.png" width="100%" alt="Wallet balance and history"></td>
+<td width="50%" valign="top"><img src="screens/16-home-wallet-bonus.png" width="100%" alt="Home with the bonus card"></td>
+<td width="50%" valign="top"><img src="screens/14-wallet-topup.png" width="100%" alt="Top-up page"></td>
 </tr>
 <tr>
 <td valign="top"><b>Promote top-ups.</b> The home page displays the available top-up bonus.</td>
 <td valign="top"><b>Add credit.</b> Customers can top up $20, $50 or $100, once a day, with the bonus displayed upfront.</td>
+</tr>
+<tr>
+<td width="50%" valign="top"><img src="screens/15-wallet-checkout.png" width="100%" alt="Paying from the wallet"></td>
+<td width="50%" valign="top"><img src="screens/13-customer-wallet.png" width="100%" alt="Wallet balance and history"></td>
+</tr>
+<tr>
 <td valign="top"><b>Pay instantly.</b> Customers select the wallet at checkout without going through PayNow.</td>
 <td valign="top"><b>Track transactions.</b> Customers can view their wallet balance, payments and refunds.</td>
 </tr>
@@ -151,16 +155,16 @@ Once a customer taps **I've Paid**, the order appears under **To Cook** on the k
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><img src="screens/07a-kds-new-order.png" width="100%" alt="New order arrives"></td>
-<td width="33%" valign="top"><img src="screens/07b-kds-preparing.png" width="100%" alt="Preparing"></td>
-<td width="33%" valign="top"><img src="screens/07c-kds-ready-done.png" width="100%" alt="Done"></td>
+<td width="50%" valign="top"><img src="screens/07a-kds-new-order.png" width="100%" alt="New order arrives"></td>
+<td width="50%" valign="top"><img src="screens/07b-kds-preparing.png" width="100%" alt="Preparing"></td>
 </tr>
 <tr>
 <td valign="top"><b>Order received.</b> Staff see the order, including add-ons, preparation notes and a summary of items.</td>
 <td valign="top"><b>Preparation tracked.</b> Staff move each order through the workflow by cooking and selecting Mark Ready. A wait timer tracks how long each order has been pending.</td>
-<td valign="top"><b>Order completed.</b> Completed orders leave the active queue, and the daily tally updates.</td>
 </tr>
 </table>
+
+**Order completed.** Completed orders leave the active queue, and the daily tally updates.
 
 Walk-in customers can also place their orders at the **staff till**. These orders enter the same kitchen queue and follow the same menu and business rules ([screen](screens/08-staff-pos-till.png)).
 
@@ -178,10 +182,7 @@ The figures below are sample numbers from a made-up day. The report layout is th
 
 ### Step 1 · Reconcile the bank tally
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top"><img src="screens/09-staff-reports-cash-tally.png" width="100%" alt="End-of-day tally"></td>
-<td width="45%" valign="top">
+<img src="screens/09-staff-reports-cash-tally.png" width="100%" alt="End-of-day tally">
 
 **Compare bank receipts against expected collections.** Staff enter the amount received by the bank. The till compares it against the expected amount from the day's transactions. Any difference is recorded separately and does not alter the sales figures.
 
@@ -192,10 +193,6 @@ The sales breakdown covers three channels:
 - **NSC:** This outlet's counter and app orders.
 - **Delivery:** App orders delivered to fixed stops.
 - **Ninja Van:** Sales from the separate delivery-partner stand's own till, obtained from its system.
-
-</td>
-</tr>
-</table>
 
 ### Step 2 · Staff submit the daily report
 
