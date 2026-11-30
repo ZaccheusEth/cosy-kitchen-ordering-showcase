@@ -23,10 +23,18 @@
 
 ## 1. Customers order and pay from their phones
 
-| | | |
-|---|---|---|
-| <img src="screens/01-customer-menu.png" width="240" alt="Menu"> | <img src="screens/04-customer-paynow.png" width="240" alt="Pay with PayNow"> | <img src="screens/05-customer-order-ready.png" width="240" alt="Order ready"> |
-| **Browse and order.** Customers order through Telegram without installing another app. The menu reflects current availability, and dishes can be customised. | **Pay with PayNow.** Each order generates a unique QR code for the exact amount. Customers tap I've Paid to submit their payment confirmation and send the order to the kitchen. Actual payment receipts are subsequently verified against the bank statement. | **Track the order.** Customers can follow their order from confirmation to preparation and collection readiness. |
+<table>
+<tr>
+<td width="33%" valign="top"><img src="screens/01-customer-menu.png" width="100%" alt="Menu"></td>
+<td width="33%" valign="top"><img src="screens/04-customer-paynow.png" width="100%" alt="Pay with PayNow"></td>
+<td width="33%" valign="top"><img src="screens/05-customer-order-ready.png" width="100%" alt="Order ready"></td>
+</tr>
+<tr>
+<td valign="top"><b>Browse and order.</b> Customers order through Telegram without installing another app. The menu reflects current availability, and dishes can be customised.</td>
+<td valign="top"><b>Pay with PayNow.</b> Each order generates a unique QR code for the exact amount. Customers tap I've Paid to submit their payment confirmation and send the order to the kitchen. Actual payment receipts are subsequently verified against the bank statement.</td>
+<td valign="top"><b>Track the order.</b> Customers can follow their order from confirmation to preparation and collection readiness.</td>
+</tr>
+</table>
 
 ## 2. Loyalty and prepaid payments
 
@@ -49,10 +57,20 @@
 
 ### Prepaid wallet (NSC)
 
-| | | | |
-|---|---|---|---|
-| <img src="screens/16-home-wallet-bonus.png" width="170" alt="Home with the bonus card"> | <img src="screens/14-wallet-topup.png" width="170" alt="Top-up page"> | <img src="screens/15-wallet-checkout.png" width="170" alt="Paying from the wallet"> | <img src="screens/13-customer-wallet.png" width="170" alt="Wallet balance and history"> |
-| **Promote top-ups.** The home page displays the available top-up bonus. | **Add credit.** Customers can top up $20, $50 or $100, once a day, with the bonus displayed upfront. | **Pay instantly.** Customers select the wallet at checkout without going through PayNow. | **Track transactions.** Customers can view their wallet balance, payments and refunds. |
+<table>
+<tr>
+<td width="25%" valign="top"><img src="screens/16-home-wallet-bonus.png" width="100%" alt="Home with the bonus card"></td>
+<td width="25%" valign="top"><img src="screens/14-wallet-topup.png" width="100%" alt="Top-up page"></td>
+<td width="25%" valign="top"><img src="screens/15-wallet-checkout.png" width="100%" alt="Paying from the wallet"></td>
+<td width="25%" valign="top"><img src="screens/13-customer-wallet.png" width="100%" alt="Wallet balance and history"></td>
+</tr>
+<tr>
+<td valign="top"><b>Promote top-ups.</b> The home page displays the available top-up bonus.</td>
+<td valign="top"><b>Add credit.</b> Customers can top up $20, $50 or $100, once a day, with the bonus displayed upfront.</td>
+<td valign="top"><b>Pay instantly.</b> Customers select the wallet at checkout without going through PayNow.</td>
+<td valign="top"><b>Track transactions.</b> Customers can view their wallet balance, payments and refunds.</td>
+</tr>
+</table>
 
 - Until 31/12/26, every top-up earns 10% bonus credit. It can be used for orders but is not refundable.
 - **Wallet reconciliation:** The system compares wallet top-ups against the bank statement file. Unmatched transactions are flagged for the owner to verify.
@@ -131,10 +149,18 @@ Notifications are designed to focus on information that requires customer attent
 
 Once a customer taps **I've Paid**, the order appears under **To Cook** on the kitchen display screen.
 
-| | | |
-|---|---|---|
-| <img src="screens/07a-kds-new-order.png" width="300" alt="New order arrives"> | <img src="screens/07b-kds-preparing.png" width="300" alt="Preparing"> | <img src="screens/07c-kds-ready-done.png" width="300" alt="Done"> |
-| **Order received.** Staff see the order, including add-ons, preparation notes and a summary of items. | **Preparation tracked.** Staff move each order through the workflow by cooking and selecting Mark Ready. A wait timer tracks how long each order has been pending. | **Order completed.** Completed orders leave the active queue, and the daily tally updates. |
+<table>
+<tr>
+<td width="33%" valign="top"><img src="screens/07a-kds-new-order.png" width="100%" alt="New order arrives"></td>
+<td width="33%" valign="top"><img src="screens/07b-kds-preparing.png" width="100%" alt="Preparing"></td>
+<td width="33%" valign="top"><img src="screens/07c-kds-ready-done.png" width="100%" alt="Done"></td>
+</tr>
+<tr>
+<td valign="top"><b>Order received.</b> Staff see the order, including add-ons, preparation notes and a summary of items.</td>
+<td valign="top"><b>Preparation tracked.</b> Staff move each order through the workflow by cooking and selecting Mark Ready. A wait timer tracks how long each order has been pending.</td>
+<td valign="top"><b>Order completed.</b> Completed orders leave the active queue, and the daily tally updates.</td>
+</tr>
+</table>
 
 Walk-in customers can also place their orders at the **staff till**. These orders enter the same kitchen queue and follow the same menu and business rules ([screen](screens/08-staff-pos-till.png)).
 
@@ -154,7 +180,7 @@ The figures below are sample numbers from a made-up day. The report layout is th
 
 <table>
 <tr>
-<td width="55%"><img src="screens/09-staff-reports-cash-tally.png" alt="End-of-day tally"></td>
+<td width="55%" valign="top"><img src="screens/09-staff-reports-cash-tally.png" width="100%" alt="End-of-day tally"></td>
 <td width="45%" valign="top">
 
 **Compare bank receipts against expected collections.** Staff enter the amount received by the bank. The till compares it against the expected amount from the day's transactions. Any difference is recorded separately and does not alter the sales figures.
@@ -175,8 +201,8 @@ The sales breakdown covers three channels:
 
 <table>
 <tr>
-<td width="50%"><img src="screens/12a-daily-report-submit.png" alt="Daily report card, ready to submit"></td>
-<td width="50%"><img src="screens/12b-daily-report-submitted.png" alt="Daily report submitted"></td>
+<td width="50%" valign="top"><img src="screens/12a-daily-report-submit.png" width="100%" alt="Daily report card, ready to submit"></td>
+<td width="50%" valign="top"><img src="screens/12b-daily-report-submitted.png" width="100%" alt="Daily report submitted"></td>
 </tr>
 <tr>
 <td valign="top">
@@ -196,7 +222,7 @@ The sales breakdown covers three channels:
 
 <table>
 <tr>
-<td width="50%"><img src="reports-actual/1c-automated-outlet-post.png" alt="Daily report"></td>
+<td width="50%" valign="top"><img src="reports-actual/1c-automated-outlet-post.png" width="100%" alt="Daily report"></td>
 <td width="50%" valign="top">
 
 **One consolidated report.** The system automatically posts the daily report in one message. It includes sales by channel, total sales, staff shifts, best sellers by channel with a one-line insight, and notes for the next shift.
