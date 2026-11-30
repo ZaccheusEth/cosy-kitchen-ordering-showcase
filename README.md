@@ -126,7 +126,8 @@ Pork Belly Rice is sold out (Order IN-027)
 
 Tap below to pick a replacement, or we'll refund $5.90 in 15 minutes.
 
-If your pick costs more, you'll pay the difference in the app before the swap goes through.
+If your pick costs more, you'll pay the difference in the app
+before the swap goes through.
 ```
 
 **No replacement chosen in time**: when it was the only dish, the order is cancelled and refunded to the wallet.
@@ -142,7 +143,8 @@ Use it on your next order.
 ```
 🎯 Stamp collected — you now have 3 stamps!
 
-🎁 You've unlocked Any Homemade Drink — it's free on your next order. Just add it to your cart to redeem.
+🎁 You've unlocked Any Homemade Drink — it's free on your next order.
+Just add it to your cart to redeem.
 ```
 
 Unpaid orders receive a reminder followed by an expiry notification with a one-tap reorder option. Delivery customers receive an arrival notification shortly before their scheduled slot.
