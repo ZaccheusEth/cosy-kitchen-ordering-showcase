@@ -260,14 +260,4 @@ The reasoning behind these decisions is documented in [design choices](design-ch
 
 ---
 
-## Why the Forward Deployed Engineer track
-
-I am applying for the Forward Deployed Engineer track at AI Singapore's AIAP programme.
-
-Running a business has given me first-hand experience with the operational challenges that technology needs to solve. I understand how ordering, payments, kitchen workflows, staff coordination and reporting work in practice. This allows me to identify the underlying business requirements before deciding how a technical solution should work.
-
-This project brings those two areas together. I translated operational needs into system requirements, directed AI-assisted development and tested the resulting workflows in a live business environment.
-
-I want to build on this experience through AIAP and develop the engineering capabilities to solve business problems through practical technology solutions.
-
 *All screens come from a private test copy with made-up demo data. No real customer, order or staff data appears.*
